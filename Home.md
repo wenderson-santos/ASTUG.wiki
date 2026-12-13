@@ -1,6 +1,6 @@
 ## Welcome to the ASTUG wiki!
 
-#Supabase na VPS (self-host)
+# Supabase na VPS (self-host)
 Aplique as migrações no projeto (SQL Editor ou supabase db push se usar CLI apontando para o host).
 No painel Auth, ative o provedor Google e configure URLs de redirect dos apps.
 Copie a URL do projeto e a anon key para os ficheiros .env (ver abaixo) ou use --dart-define em CI/build.
